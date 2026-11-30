@@ -36,6 +36,7 @@ Desktop UI (Vite + React 19 + Electron 45) for Peace Breaker Bot: browse and fav
 
 - Skills in `.claude/skills/`: `add-ipc-channel` and `add-component`.
 - `.claude/settings.json` allows the routine commands and denies force-push, tags, releases and workflow runs.
+- `opencode.json` repeats the denies as OpenCode policies; change both together.
 
 ## Contract with the bot
 
